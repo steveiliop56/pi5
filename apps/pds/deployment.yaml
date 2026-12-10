@@ -1,0 +1,34 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: pds-dp
+  namespace: pds
+  labels:
+    app: pds
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: pds
+  template:
+    metadata:
+      labels:
+        app: pds
+    spec:
+      containers:
+        - name: pds
+          image: ghcr.io/bluesky-social/pds:0.4.600
+          ports:
+            - containerPort: 3000
+              name: api
+          volumeMounts:
+            - name: pds-data
+              mountPath: /pds
+          envFrom:
+            - secretRef:
+                name: pds-secret
+      volumes:
+        - name: pds-data
+          hostPath:
+            path: /mnt/ssd/app-data/pds/data
+            type: DirectoryOrCreate

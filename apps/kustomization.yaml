@@ -16,3 +16,4 @@ resources:
   - whoami
   - oidc-conformance
   - nextcloud
+  - pds
