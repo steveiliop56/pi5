@@ -17,7 +17,7 @@ spec:
     spec:
       containers:
         - name: pds
-          image: ghcr.io/bluesky-social/pds:0.4.600
+          image: ghcr.io/bluesky-social/pds:0.4.5069
           ports:
             - containerPort: 3000
               name: api
