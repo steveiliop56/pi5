@@ -1,0 +1,51 @@
+apiVersion: networking.k8s.io/v1
+kind: Ingress
+metadata:
+    name: garage-admin
+    namespace: garage
+    annotations:
+        cert-manager.io/cluster-issuer: cloudflare-issuer
+        traefik.ingress.kubernetes.io/router.entrypoints: web,websecure
+        traefik.ingress.kubernetes.io/router.middlewares: infra-redirect-https@kubernetescrd
+spec:
+    rules:
+        - host: ENC[AES256_GCM,data:T/mlZojIY6i4BxHdOrG5le/JgcNfg6G1gjo=,iv:4z/ljx6g9Ad/G6v3iGbWxWt4HSrRyuFClptoZJW4B4w=,tag:3p++kORxxP5e31Dkc6NHug==,type:str]
+          http:
+            paths:
+                - path: /
+                  pathType: Prefix
+                  backend:
+                    service:
+                        name: garage-release-metrics
+                        port:
+                            number: 3903
+    tls:
+        - secretName: garage-admin-tls
+          hosts:
+            - ENC[AES256_GCM,data:DfxZF36f0hRjhv0uZSLw20QFUtN9Ddn6D5Q=,iv:vB/KkpKBYtF5f1Yax/RFz1H+qujFCTPTlDv40qaRBOA=,tag:nFG5ROAciWq7qnE8yhbfKw==,type:str]
+sops:
+    lastmodified: "2026-12-14T21:19:30Z"
+    mac: ENC[AES256_GCM,data:Z2gCUosUUyDsHIooJlHzRP1pE+rPu/+61NeSM0YAUEZRV1xDbV8D08g25HaJAWMadURLjjHsDZee0+jW7kwdlbuwVVI7+4GXdzVONfT1s9fEyRwe6uwSiATP1u1J2eq7PsQnpTv1bN0p3LLwYvXsFH8tLICcBxzWrGjU2ayx5zU=,iv:q/UPwr5AfwH2cLqdSd8Gd3dY6slkf3gi+G+/3VWkh6k=,tag:epXpAlQf5BAXWjFznfqdCQ==,type:str]
+    pgp:
+        - created_at: "2026-12-14T21:19:30Z"
+          enc: |-
+            -----BEGIN PGP MESSAGE-----
+
+            hQIMA1R72LzcpgpmAQ/+M8SQNHwAEc7+SP4lXtrwgPAH+A1ZjcU4nQe/YY5dGhcc
+            nPA4lwL2zpIEeZf22eKsWlEbqDz6ivGLvR3uAoehsRneZJR04QThX9RoPdqll7Wf
+            3I94WDNLKTqILAYYtSgZgPRu25rLEFH3ZPHTHEglRg5UUDa77cFEQeRYcwOQ/QkI
+            zgk42WYVSYc9hLJmM50nOhFLPBeL5d+zNjCwewC36cXbfkrA+R1BlHUDsnZyREaO
+            38kpJnPuWEOuJ7BifmQH92nREf1wOtMm4OsFKfiumWSrLCOGnZLMPniJi3flm3TQ
+            rH1rleHSTwH0Iil0M4v3No1ppjDqnV86AI/dgxmLls78/2cSz+LGASKq26V9mM+a
+            ILRaRWLT28sREf/YIBau0QvY+6NcBCHbtCGM0uSD6JGrecdIxprHN7IMs7/pcqU/
+            8oxdeXTmN7TYZIrTzadm56Uot/mvT2Psa6bOxMMHTTWf53gq25DXnVjca3/C//uF
+            oB23djs1Sqk0Zp6HnyrPNSRjnXO/xHE77t2uwip3/Cp+pVPI10Gxe1hD1qNAclp7
+            Yn7CHjhayXAqJyMoDytwj8w3iDS8jR3ThMfHzczgNyQnw3C9pI/Hs54vzoSrDy3l
+            7kzlMrTrpQln3QfbE/oMDKJdDrnCRgZnHROMhMiB8rGDfINZuj//3rXmHpt3JyPS
+            XgH+x91cinSAC7lXMLynvlC9fOclkFrcdNunXc0s3/SOQ9ffOTO9nr2B4Bpe4e9z
+            xjtfbUW32eTMC2MpKnbAq9k29XYlehKGfKKL/ePTFGFS8mXA4GoaSEDxJ0PSPeg=
+            =lUKd
+            -----END PGP MESSAGE-----
+          fp: 08083A92DBB719D2E10998259B44720A645D6802
+    encrypted_regex: ^(data|stringData|email|apiToken|host|hosts|tinyauth\.apps\.[a-zA-Z0-9_-]+\.config\.domain|rootDomain)$
+    version: 3.12.2
