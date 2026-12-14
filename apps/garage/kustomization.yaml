@@ -3,7 +3,7 @@ kind: Kustomization
 
 resources:
   - namespace.yaml
-  - secrets.yaml
+  - secret.yaml
   - repo.yaml
   - release.yaml
   - ingress.yaml
