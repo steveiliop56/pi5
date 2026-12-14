@@ -19,7 +19,7 @@ spec:
                         api:
                             bindAddr: '[::]:3900'
                             region: home
-                            rootDomain: ENC[AES256_GCM,data:aahV2FxtSDMQcfJzGExW6iXHVkDeaZ4=,iv:kigqB3Xb/vZGAH0H4wjUy4us2y/6lhNk1kMwx3Pw3vM=,tag:BICvJzrGRLeaxOd6KJqt9Q==,type:str]
+                            rootDomain: ENC[AES256_GCM,data:Tv36HepcM3YKxvOt038MhjnSN6Fb9is=,iv:mFz9/HQjEOHpcvedsmYKPUCDescZhHP12Ii1JbkyEvU=,tag:ZsYNQwuow3VtUSlS8jujFg==,type:str]
                     admin:
                         apiBindAddr: '[::]:3903'
                 environment:
@@ -42,7 +42,7 @@ spec:
                     meta:
                         hostPath: /mnt/ssd/app-data/garage/meta
                     data:
-                        hostPath: ENC[AES256_GCM,data:Beer0KXTg+/ThYLTgJGvPFl0v0sAitwWB5FVLf8=,iv:AVcKMlhJjmLeX4suRQm01qXUb3hs+QIh69lupn5im3w=,tag:cY6P7mGdqH4JnfA+14o4bg==,type:str]
+                        hostPath: ENC[AES256_GCM,data:tY6FtZN+wyNa1j++9szBn3mGMUK09RykZQjERgg=,iv:J+xfaHqPmkh0SA1hoNevZHucoSSaX9l0HIdZNXcuZgc=,tag:R7l90Y1nSEkYSjKktKxY8w==,type:str]
                 ingress:
                     s3:
                         api:
@@ -53,43 +53,44 @@ spec:
                                 traefik.ingress.kubernetes.io/router.entrypoints: websecure
                                 traefik.ingress.kubernetes.io/router.tls: "true"
                             hosts:
-                                - host: ENC[AES256_GCM,data:nGOT3orrrrUW37C8aVPTy07NfXJS9A==,iv:Qv+DnFOQdE2HqsttTdik+vQauUnampBpaBwYEqLHwCc=,tag:ITDXSMoN0kGpJzvkSfXTMw==,type:str]
+                                - host: ENC[AES256_GCM,data:5og1PATxEYkHFdkOoluVFHuX/Y4TBA==,iv:rbzTW5bQ0pEQJjnHxhNZlT5xx36xnyQZ7ubSWtiDBTY=,tag:alKh9c6Cse9+XzbcQZII+g==,type:str]
                                   paths:
-                                    - path: ENC[AES256_GCM,data:fg==,iv:miGXC/BvAMouZwYMWYCJWftJU6NWfrsh2S34IvdUetQ=,tag:Cue/JQw5m4WN0UbkcX61UA==,type:str]
-                                      pathType: ENC[AES256_GCM,data:Pdszskms,iv:mO+kYz0g2f5idqq/QS0j6WhvPwYLBA5CohgNOAxA8cY=,tag:IwFAcbWaisgiBVQWMrnL6w==,type:str]
-                                - host: ENC[AES256_GCM,data:Z/FyFJi/qSJav/dAlw/XWqeVOVErFkKS,iv:hnHa3aTLNBre5NMIv/H9A+YZ3nyLIjyEprTPz6CCLd0=,tag:TQZ6S6Ho/RzKcYbf51RI/Q==,type:str]
+                                    - path: ENC[AES256_GCM,data:+Q==,iv:CH7AmVp3kNj6KWuzV7O4nfbF1YlxkMDd8BMoUMLnNZ4=,tag:/m/Xv5L9YTjhG4iYVoLziA==,type:str]
+                                      pathType: ENC[AES256_GCM,data:U00xOAoi,iv:J0pEW6nMtVTpJcEGql+kdCxB5VMeHD4anQTu0StBtus=,tag:yMVig0OBezSis+sSLKhFhQ==,type:str]
+                                - host: ENC[AES256_GCM,data:RKtjQEwhdcuTPeCpQOihs2oHKYIXYK3P,iv:QJ+BnznV69ou0bKB+KZetcmx0BqRfibupBLDn9RJTTw=,tag:mc/B6MI42q0EurnwtW8m8A==,type:str]
                                   paths:
-                                    - path: ENC[AES256_GCM,data:Pg==,iv:LpvgO1Px2BWoBL/1geUr4pzDHKtRumu+U34xfkDstCY=,tag:BTwrsOib34WYql7EjauT9A==,type:str]
-                                      pathType: ENC[AES256_GCM,data:44zt0hhI,iv:x06LCxE8Y20H4M7sCCnSto0igK3+cIP6VvFyu9K08Rw=,tag:HKUEhXXiE/MOK+p+Ynk5jg==,type:str]
+                                    - path: ENC[AES256_GCM,data:5g==,iv:/H824F+9FrMqc3/brtAP4k2q3zZH8lG1qukSXpOsrnc=,tag:xN1VCaayLBQqWHh4Npx9+g==,type:str]
+                                      pathType: ENC[AES256_GCM,data:/qkpmLhl,iv:egPzDYKZ0llvIfYdxfbKHFTSA459ngYqZjJmkF/qY30=,tag:XN3Ow9rEsYdEUZCzsTRFoA==,type:str]
                             tls:
                                 - secretName: garage-cluster-tls
                                   hosts:
-                                    - ENC[AES256_GCM,data:IdsrvhRXcHBgQHToFJHIlwPwxK5D3Q==,iv:Jn/eCpvUytdXnsBRAQkMNxss3E5Ipti6qOIgdOz/kgk=,tag:XwNySG1LpHcyF1134SqQSQ==,type:str]
-                                    - ENC[AES256_GCM,data:j2i6ePaguhAFhAmwY1oXCNG+pBqnFBgq,iv:ZlUi5cGWmPlSXGgeHx1Q/CQ7dkd1cDekOBgigltxpfs=,tag:tNFgcNZhmG6CGbXeJ/ygZg==,type:str]
-            metrics:
-                enabled: true
+                                    - ENC[AES256_GCM,data:gAhFDtQ4EFJCHjFgvv/C7FvwYL1QMA==,iv:RAcVrHpuH3+5S1t2hWwzDJuSQyejvrSH2HXT3CuBlUc=,tag:3cOcKi2gZRxo7PU6V+csCg==,type:str]
+                                    - ENC[AES256_GCM,data:C9OJIdA6Rs/tRpSh6qm/UrVk5Mny5S9A,iv:QzJqKNDWxejybuT7YI3z60bvoves0ncebYa3xrwDi9o=,tag:GeY8c8fRCvuqtQ0XsNvBAA==,type:str]
+                monitoring:
+                    metrics:
+                        enabled: true
 sops:
-    lastmodified: "2026-12-14T21:19:15Z"
-    mac: ENC[AES256_GCM,data:x6xUqMHKnRbt4z91pXLY2/Pk9GP/5LrbwMloU958nPvCawa3w0NVCjJuTwLoTQtd1GFXcqdnG25JC5tsELULXmKbOWJbeeJBVOCb7wqodAYnPSkVxuGXE7Japc9eQxFXgactcSQhvaQ9QIWjNWOGUTQeY0K1RkvhTokAgton72E=,iv:aOZ3BKEX8Y/dMmBk4bwvhYCfKwosONQEZyi66JRcCHU=,tag:jNwc6/byWGdHSKUINQ4kww==,type:str]
+    lastmodified: "2026-12-14T21:54:56Z"
+    mac: ENC[AES256_GCM,data:ad8NG8nvjVsjL+fYmpGwXTPJGyjco1niZPM3zR83bJ0cFLh4sNQnody5x8upun8vvh6FdEPU8xt62FVk8Dyav0Bd62jC11R8aSVsYe5GzlSpHUqhkccZ9GoMsVclpA2NetJcLJbSbnZVzpuiQlH1f8Tq0dKc9q9ZxP8GVRXlfss=,iv:arkFpJwT0gDGaEMHLC+tL7gkvvgar6Wm9qiF/8+jepU=,tag:GPqr1SEMp9httEpvk5l82g==,type:str]
     pgp:
-        - created_at: "2026-12-14T21:19:15Z"
+        - created_at: "2026-12-14T21:54:56Z"
           enc: |-
             -----BEGIN PGP MESSAGE-----
 
-            hQIMA1R72LzcpgpmAQ/8DqrDVuFCD1w/RDApZXltRQODZ0SFF0RSGteEW/URXjpA
-            KYonpJzIqEk/f/6iFkfYlAbvv7FXRZQXXMCe5UX/LAujV+8ThWA+6fxeMFPCzWMj
-            wxWADIJbJ+qzP38CXls2AhrX59ibGI50iR53hnnEXyr0cnz00j8SuTPZ4+2c16LJ
-            MfLClrSLD4UwCz0fjLiHFYeSfh2xLyrduzn3kvMD5cy2Dl/VOxC354OH/nWBV8V4
-            AIXzwkoIXX2F4IbtIb8gBVwnlf0p84pr43BDy3vaGuBGwCFgerzS6yzlfWriMbKB
-            DJ+aEnHyCY4cDvmvST3JkSZGIY899iuAO9ySwfhxOlFUMyWrC+X/fg7SUE4M6TEk
-            m2dngOzAzL6xlSx4TDlQ5IrpQCguFcLov560f0BG1fvrd/fWmrG0GtNIOSujiZNn
-            tUwc+Z5n0T6hyRDJopuPuywj1QGt2x6lqaQSOycTB0OcYoWh5d5ncD1s9OWyvlDe
-            5YXDRe9BZV6X5nJSr792pDaSxmMoFgh79XSTNqOAI8RX0ZmnU4GHmjS2V8ztH8pg
-            jyDTnJMS5LW5HxaPKmbd65z4R7y7Ex6hZsvil1tRcALoJ3aP5fDXNaou4Ax7Z3zP
-            6eKkcLoyBi4YKM0LCBG7fRTSnul2jQtGEwe4SnVjlwRe+jkyRTomwr2jT+SB1wfS
-            XAHJu4+wUMnhOIDo4RxQzVv5Xkyjhy0FEizZ/B0Y0BaqAIOKrKQ6pZAXJV5Vh4Cj
-            dAt/bG9Wc8171AYztYG2Wc4rH9VCdjFvbIXdaXhLL52vwW3HlPle3Z1X/Rus
-            =5qtt
+            hQIMA1R72LzcpgpmAQ/8Dxb22WVU9xP2kAMlVFviSBl0FIxcsxMyMB8Of5bsI1iH
+            3EiMMt+gd/3GQxwLlmiqRvV5XWywPxM1aTiwKxAMWz9iJG/EBtrsbHezmfiEYcaY
+            vGqIiCR0U+gf2KV+fgYFCvgexVrh+Cmb0t4WNwoHLFZxX+R9xWctvY5UCwWJsXwE
+            Y4qvX5S9HDxk9nTKbcOtfe81kjzhAHhKEOiASU6LKXLCTYmNC4M15cU7qmK3zsiQ
+            a4eCaN6b76Gs85EMHL6DGNejJxfakxMfWvOxi5qg7JRNDoMUFSvYAmk1bBadsDQp
+            J+02W5jKus4DInHkvrStM33t5zwpNMYkMkFAV+3FwTCfV1G4eM1XxOfsLEN7DEGx
+            toNGcawZffoiUC1t93lq1FYSVQaLJqmx5WZW9tJRLM6kMvQXEjcvKAONxGHIX59T
+            PFya3/arvf4ucIxXLprcefSfX1MlVu0HT9qLuyxmHoRw9cUuLqMsoQN0L1p3MaXj
+            WPQfV8CZFFpzx8dIzFZevL0V/ilx+z5U/xUM0n2AOfu8SfzT7k+ud/csZhRXFFSJ
+            UTXVPLhuIgKn0Eu5zq1+17onyjYDA2gVIaT77iJeNHGCM9c8KGhlH9mqDD98WbEh
+            DvLvLWNhyVQJ9EEHJJUTiU4PLKT1+983zRY/qPGW29PyjNYCeVKafuTXh1s1ksLS
+            XgFTX8TXVUmhJk4Yxj5/smpRAowILW1bRKZwyt9KKMufIy/OOK2SSRVbOjM/z7kp
+            giVYP4rXzgA+RffS0ZrLbD72uPdbV2tygo9wjxsjGj/EkW5Mmi0/j9+pK5/0h3A=
+            =6Um8
             -----END PGP MESSAGE-----
           fp: 08083A92DBB719D2E10998259B44720A645D6802
     encrypted_regex: ^(data|stringData|email|apiToken|host|hosts|tinyauth\.apps\.[a-zA-Z0-9_-]+\.config\.domain|rootDomain)$
